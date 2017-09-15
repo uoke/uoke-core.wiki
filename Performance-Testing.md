@@ -7,7 +7,8 @@
 
 ## 實際運行中的測試性能報告
 > 基于 大Json数据测试 ( 文本测试2次 )
-ab -c 1000 -n 20000 http://www.mytag.hk/Test/Index
+
+> ab -c 1000 -n 20000 http://www.mytag.hk/Test/Index
 
 
 
