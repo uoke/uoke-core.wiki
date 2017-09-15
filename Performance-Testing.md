@@ -6,10 +6,14 @@
 
 
 ## 實際運行中的測試性能報告
-基于 大Json数据测试 ( 文本测试2次 )
+> 基于 大Json数据测试 ( 文本测试2次 )
 ab -c 1000 -n 20000 http://www.mytag.hk/Test/Index
 
-> root@m:~# ab -n 2000 -c 80 http://www.mytag.hk/Test/Index
+
+
+
+
+root@m:~# ab -n 2000 -c 80 http://www.mytag.hk/Test/Index
 This is ApacheBench, Version 2.3 <$Revision: 1604373 $>
 Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
 Licensed to The Apache Software Foundation, http://www.apache.org/
